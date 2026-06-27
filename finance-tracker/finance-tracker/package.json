@@ -1,0 +1,12 @@
+{
+  "name": "the-ledger",
+  "version": "1.0.0",
+  "description": "A personal finance tracker styled as an old accountant's ledger book.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
